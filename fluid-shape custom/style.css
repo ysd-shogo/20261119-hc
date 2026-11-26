@@ -1,0 +1,202 @@
+@charset "utf-8";
+
+/* ====================
+  全体共通
+==================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #111;
+    font-size: 16px;
+    min-width: 1200px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ====================
+  header
+==================== */
+
+/*** ヘッダー全体 ***/
+header {
+    height: 596px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background: url(img/header.svg) no-repeat top right/contain;
+}
+
+/*** ロゴ/ナビ ***/
+.links .logo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px 0;
+}
+
+/* logo */
+.links .logo {
+    font-size: 48px;
+}
+
+/* nav */
+.links nav {
+    display: flex;
+    gap: 50px;
+}
+
+.links nav a {
+    color: #fff;
+}
+
+/* メインコピー */
+.main-copy {
+    width: 100%;
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+    margin: 1em 0 0;
+    letter-spacing: .1em;
+}
+
+/* サブコピー */
+.sub-copy {
+    font-size: 32px;
+    position: absolute;
+    left: 200px;
+    bottom: 0;
+}
+
+/* ====================
+  main共通
+==================== */
+main {
+    width: 1200px;
+    margin: auto;
+}
+
+section {
+    margin: 120px auto;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 1em;
+}
+
+/*** テキストエリア共通(.feature/.section-2) ***/
+.text-area p {
+    font-size: 20px;
+}
+
+/* ====================
+  .featureセクション
+==================== */
+
+/*** セクション全体 ***/
+.feature {
+  display: flex; /* フレックスレイアウト */
+  flex-direction: row-reverse; /* 要素の並びを反転 */
+  justify-content: center; /* 中央寄せ */
+  gap: 100px; /* 要素間隔 */
+}
+
+/*** テキストエリア（画面右） ***/
+.feature .text-area {
+  margin-top: 100px; /* 上余白 */
+}
+
+/*** 特徴3点（画面左） ***/
+.features {
+  width: 680px; /* エリア幅 */
+  height: 600px; /* エリア高さ */
+  position: relative; /* 子要素の配置基準 */
+  text-align: center; /* テキスト中央揃え */
+  color: #fff; /* 文字色 */
+}
+
+/*** 各特徴(div)共通 ***/
+.features div {
+  position: absolute; /* 重ねて配置 */
+  display: flex; /* フレックス */
+  flex-direction: column; /* 縦並び */
+  justify-content: center; /* 縦中央 */
+  align-items: center; /* 横中央 */
+  width: 360px; /* 円の幅 */
+  height: 360px; /* 円の高さ */
+}
+
+/*** 特徴・中央 ***/
+.center {
+  background: url(img/center.svg) center/contain no-repeat; /* 中央画像 */
+  top: 0; /* 上に配置 */
+  left: 50%; /* 横中央基準 */
+  transform: translateX(-50%); /* 真ん中に補正 */
+}
+
+/*** 特徴・左 ***/
+.left {
+  background: url(img/left.svg) center/contain no-repeat; /* 左画像 */
+  left: 0; /* 左寄せ */
+  bottom: 0; /* 下寄せ */
+}
+
+/*** 特徴・右 ***/
+.right {
+  background: url(img/right.svg) center/contain no-repeat; /* 右画像 */
+  right: 0; /* 右寄せ */
+  bottom: 0; /* 下寄せ */
+}
+
+/*** 特徴の見出し ***/
+.features h3 {
+  font-size: 20px; /* 見出し文字サイズ */
+  margin-bottom: 1em; /* 下余白 */
+}
+
+/* ====================
+  .section-2セクション
+==================== */
+
+/*** セクション全体 ***/
+.section-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*** テキストエリア（画面左） ***/
+.section-2 .text-area {
+    width: 44%;
+}
+
+/*** 画像エリア（画面右） ***/
+.section-2 img {
+    width: 50%;
+    height: auto;
+}
+
+/* ====================
+  footer
+==================== */
+
+footer {
+    height: 300px;
+    background: url(img/footer.svg) top center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    color: #fff;
+    margin-top: 40px;
+}
